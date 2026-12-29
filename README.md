@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0090-subsets-ii) |
 | [0342-power-of-four](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0090-subsets-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0090-subsets-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0090-subsets-ii) |
 ## Linked List
 |  |
 | ------- |
