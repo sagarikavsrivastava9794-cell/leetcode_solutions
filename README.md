@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0066-plus-one) |
 | [0342-power-of-four](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0342-power-of-four) |
 ## Bit Manipulation
 |  |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0066-plus-one) |
 ## Binary Search
 |  |
 | ------- |
