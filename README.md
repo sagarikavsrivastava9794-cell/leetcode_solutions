@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0087-scramble-string](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0087-scramble-string) |
+| [0095-unique-binary-search-trees-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0095-unique-binary-search-trees-ii) |
 ## Manacher
 |  |
 | ------- |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0093-restore-ip-addresses) |
+| [0095-unique-binary-search-trees-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0095-unique-binary-search-trees-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -322,8 +324,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0095-unique-binary-search-trees-ii) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0095-unique-binary-search-trees-ii) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0095-unique-binary-search-trees-ii) |
 <!---LeetCode Topics End-->
