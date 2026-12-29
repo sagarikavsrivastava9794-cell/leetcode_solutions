@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0089-gray-code) |
 | [0342-power-of-four](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0342-power-of-four) |
 ## Bit Manipulation
 |  |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0089-gray-code) |
 | [0342-power-of-four](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0052-n-queens-ii](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0079-word-search) |
+| [0089-gray-code](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0089-gray-code) |
 ## Linked List
 |  |
 | ------- |
