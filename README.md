@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0025-reverse-nodes-in-k-group) |
+| [0044-wildcard-matching](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0044-wildcard-matching) |
 | [0342-power-of-four](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0342-power-of-four) |
 ## Array
 |  |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0043-multiply-strings) |
+| [0044-wildcard-matching](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0044-wildcard-matching) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0044-wildcard-matching) |
 ## Manacher
 |  |
 | ------- |
@@ -101,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0011-container-with-most-water) |
+| [0044-wildcard-matching](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0044-wildcard-matching) |
 ## Hash Table
 |  |
 | ------- |
