@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0071-simplify-path) |
+| [0076-minimum-window-substring](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0076-minimum-window-substring) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0076-minimum-window-substring) |
 ## Trie
 |  |
 | ------- |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0076-minimum-window-substring](https://github.com/sagarikavsrivastava9794-cell/leetcode_solutions/tree/master/0076-minimum-window-substring) |
 ## Matrix
 |  |
 | ------- |
